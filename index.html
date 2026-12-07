@@ -191,9 +191,9 @@
         <li class="tl-item reveal">
           <div class="tl-logo tl-logo-fill"><img src="assets/images/gca-logo.jpg" alt="Global Career Accelerator logo" onerror="this.style.display='none'" /></div>
           <div class="tl-body">
-            <span class="tl-date">Aug 2026 to Present · Tampa, FL</span>
-            <h3 class="tl-role">Cooperative Internship, Python &amp; Database Development at Global Career Accelerator</h3>
-            <p class="tl-desc">Selected for the Global Career Accelerator, a competitive internship program through USF focused on Python and database development, including a project with Intel analyzing data for real-world business cases. Collaborate with peers and industry experts in interactive, team-based sessions to solve technical problems and deliver structured project assignments.</p>
+            <span class="tl-date">Aug to Dec 2026 · Tampa, FL</span>
+            <h3 class="tl-role">Cooperative Internship (for credit), Python &amp; Database Development at Global Career Accelerator</h3>
+            <p class="tl-desc">Wrote SQL joining device and impact datasets for an Intel-sponsored case study, building age cohorts and region and device segments to estimate energy and CO2 savings from repurposing hardware.</p>
           </div>
         </li>
 
@@ -244,13 +244,20 @@
         <article class="proj reveal">
           <span class="proj-num">01</span>
           <div class="proj-body">
+            <h3 class="proj-title">GreyMatter Homepage Redesign: ReliaQuest Cybersecurity Labs</h3>
+            <p>Software Engineering Track (Front End), Oct to Nov 2026, built in React and TypeScript. Redesigned the homepage of GreyMatter, ReliaQuest's security operations platform used by 1,000+ enterprise customers, on a 5-person agile team. Built the homepage widget system with role-based layouts each user can fully customize. Proposed and built undo for widget layout edits and a half-screen mode that stacks widgets; ReliaQuest plans to adopt both. Won a 3-team competition after presenting the redesign to ReliaQuest executives.</p>
+          </div>
+        </article>
+        <article class="proj reveal">
+          <span class="proj-num">02</span>
+          <div class="proj-body">
             <h3 class="proj-title"><a href="https://github.com/diegojrobles/OffrPlus" target="_blank" rel="noopener">Offr+: Networking Pipeline for Finance Students <span aria-hidden="true">↗</span></a></h3>
             <p>A pipeline for moving and organizing contacts from cold outreach through to real connections. Eleven pages backed by 13 Postgres tables and 39 row-level security policies, so no session can reach another user's data. Three Supabase Edge Functions keep OAuth refresh tokens and API secrets server side while handling Microsoft Graph calendar sync, Teams meeting provisioning, and a job feed held under a 1,000-call monthly free tier by a shared 12-hour cache keyed on normalized queries. I built my skills with React, Postgres, and OAuth mostly by breaking this software apart and working out the problems. It runs locally and was never deployed.</p>
           </div>
         </article>
 
         <article class="proj reveal">
-          <span class="proj-num">02</span>
+          <span class="proj-num">03</span>
           <div class="proj-body">
             <h3 class="proj-title"><a href="https://github.com/diegojrobles/AI-Doctor-Chatbot-v2" target="_blank" rel="noopener">AI Doctor: Healthcare Chat Application <span aria-hidden="true">↗</span></a></h3>
             <p>Backend and infrastructure work on a four-person mentorship team, continued after the program ended. Fixed an auth middleware bypass that had left every endpoint unauthenticated, added rate limiting to public endpoints, enforced a clinician-only role, and moved deployment secrets to AWS SSM. Wrote the medical corpus loader and retrieval evaluation harness for the Chroma vector store, built the AWS deployment stack, and presented the architecture at Google DevFest.</p>
@@ -259,7 +266,7 @@
         </article>
 
         <article class="proj reveal">
-          <span class="proj-num">03</span>
+          <span class="proj-num">04</span>
           <div class="proj-body">
             <h3 class="proj-title"><a href="https://github.com/diegojrobles/AI-Server" target="_blank" rel="noopener">AI-Server: Model Inference REST API <span aria-hidden="true">↗</span></a></h3>
             <p>A Flask API serving a DistilBERT sentiment model behind API key authentication and per-client rate limiting, with health, predict, and model-listing endpoints. Moved model loading from import time to first use after the import chain began downloading a model, which had made the test suite impossible to run offline; added a handler injection seam so tests substitute a fake. Ships an offline pytest suite and a three-job GitHub Actions pipeline covering tests on Python 3.11 and 3.12, ruff lint, and a security job that scans full commit history for leaked secrets.</p>
@@ -267,7 +274,7 @@
         </article>
 
         <article class="proj reveal">
-          <span class="proj-num">04</span>
+          <span class="proj-num">05</span>
           <div class="proj-body">
             <h3 class="proj-title"><a href="https://github.com/diegojrobles/C-DataBase" target="_blank" rel="noopener">Email Database: In-Memory Record Store <span aria-hidden="true">↗</span></a></h3>
             <p>My first project. A REPL-driven record store in C with a hand-written statement parser, fixed-layout row serialization, insert and select execution, and manual memory teardown.</p>
